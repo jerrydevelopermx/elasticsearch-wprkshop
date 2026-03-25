@@ -1,4 +1,4 @@
-# elasticsearch-wprkshop
+# elasticsearch-workshop
 
 ## Requisites
 
