@@ -1,0 +1,6 @@
+Pipfile.lock
+venv/
+.env/
+#Dockerfile
+.DS_Store
+.python-version
