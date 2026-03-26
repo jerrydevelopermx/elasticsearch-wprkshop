@@ -1,4 +1,5 @@
 Pipfile.lock
+myenv
 venv/
 .env/
 #Dockerfile

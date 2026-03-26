@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-a1@e&$okit167k87(s80x5qp+ob-e4-$lc3l*a%j#88rmizi6y
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ["*"]
 
 
 # Application definition
@@ -37,7 +37,8 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-    'searcher'
+    'searcher',
+    'django_elasticsearch_dsl',
 ]
 
 MIDDLEWARE = [
@@ -77,6 +78,12 @@ DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.sqlite3',
         'NAME': BASE_DIR / 'db.sqlite3',
+    }
+}
+
+ELASTICSEARCH_DSL = {
+    'default' : {
+        'hosts': 'http://localhost:9200'
     }
 }
 
